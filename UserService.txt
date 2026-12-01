@@ -1,2 +1,4 @@
 Get data from user
 process the data
+
+create an Avatar for user
